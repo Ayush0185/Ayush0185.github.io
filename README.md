@@ -11,4 +11,4 @@ Personal developer portfolio showcasing my AI & ML engineering projects, RAG sys
 
 ## Links
 - **GitHub:** [github.com/Ayush0185](https://github.com/ayush0185)
-- **LinkedIn:** [www.linkedin.com/in/kumar--ayush](www.linkedin.com/in/kumar--ayush)
+- **LinkedIn:** [linkedin.com/in/kumar--ayush](https://linkedin.com/in/kumar--ayush)
