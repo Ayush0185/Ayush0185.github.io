@@ -2,7 +2,7 @@
 
 Personal developer portfolio showcasing my AI & ML engineering projects, RAG systems, tech stack, and resume.
 
-**Live Site:** [chandanghub.github.io](https://chandanghub.github.io)
+**Live Site:** [Ayush0185.github.io](https://Ayush0185.github.io)
 
 ## Built With
 - HTML5
