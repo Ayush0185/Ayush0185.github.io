@@ -10,5 +10,5 @@ Personal developer portfolio showcasing my AI & ML engineering projects, RAG sys
 - GitHub Pages
 
 ## Links
-- **GitHub:** [github.com/ChandanGhub](https://github.com/ChandanGhub)
-- **LinkedIn:** [linkedin.com/in/chandan1500](https://linkedin.com/in/chandan1500)
+- **GitHub:** [github.com/Ayush0185](https://github.com/ayush0185)
+- **LinkedIn:** [www.linkedin.com/in/kumar--ayush](www.linkedin.com/in/kumar--ayush)
